@@ -50,8 +50,20 @@ save
 ping -c1 google.com
 exit
 
-- configuring web01 -
+configuring web01 -
 - set ip and hostname -
 nmtui
 - ip address: 172.16.50.3/29
 - gateway and dns: 172.16.50.2
+- set hostname to: fw01-colin
+
+configuring fw01 for NAT and DNS Forwarding on fw01
+- configure
+- set nat source rule 10 description "NAT FROM DMZ to WAN"
+- set nat source rule 10 outbound-interface eth0
+- set nat source rule 10 source address 172.16.50.0/29
+- set nat source rule 10 translation address masquerade
+- commit
+- save
+- show nat source rule 10
+
