@@ -49,3 +49,9 @@ commit
 save
 ping -c1 google.com
 exit
+
+- configuring web01 -
+- set ip and hostname -
+nmtui
+- ip address: 172.16.50.3/29
+- gateway and dns: 172.16.50.2
