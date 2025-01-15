@@ -4,22 +4,25 @@ lab 1.1
 - Network Adapter 1 SEC-350-02-WAN 
 - change password: passwd
 - new password DubbBack2!
-- add user
+
+- add user -
 - sudo adduser colin
 - sudo usermod -aG sudo colin
 - sudo hostnamectl set-hostname rw01-colin
+
 - setting static ip - 
 - open advanced network configuration
 - set ipv4 address manualy 
 
-Setting up fw01 - 
-changing hostname - 
-configure 
-set system host-name fw01-colin
-commit
-save
-exit
-Interface Assignment - 
+- Setting up fw01 - 
+- changing hostname - 
+- configure 
+- set system host-name fw01-colin
+- commit
+- save
+- exit
+
+- Interface Assignment - 
 show interfaces
 #if any say "address dhcp" you need to delete the dhcp configurations before you continue
 set interface descriptions - 
