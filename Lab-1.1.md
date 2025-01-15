@@ -1,20 +1,20 @@
 lab 1.1 
 
-- Setting up rw01 
+Setting up rw01 
 - Network Adapter 1 SEC-350-02-WAN 
 - change password: passwd
 - new password DubbBack2!
 
-- add user -
+add user -
 - sudo adduser colin
 - sudo usermod -aG sudo colin
 - sudo hostnamectl set-hostname rw01-colin
 
-- setting static ip - 
+setting static ip - 
 - open advanced network configuration
 - set ipv4 address manualy 
 
-- Setting up fw01 - 
+Setting up fw01 - 
 - changing hostname - 
 - configure 
 - set system host-name fw01-colin
