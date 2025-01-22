@@ -1,5 +1,5 @@
 Colin Woodrow 
-SYS 350
+SEC 350
 Term 2
 
 URL - http://vcenter02.cyber.local
