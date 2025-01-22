@@ -1,4 +1,6 @@
-lab 1.1 
+Colin Woodrow
+SEC 350
+Term 2
 
 Setting up rw01 
 - Network Adapter 1 SEC-350-02-WAN 
@@ -69,4 +71,17 @@ configuring fw01 for NAT and DNS Forwarding on fw01
 - commit
 - save
 - show nat source rule 10
+
+Deliverable 1:  Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window similar to the following screenshot.
+![Screenshot 2025-01-15 104015](https://github.com/user-attachments/assets/29a5fd6f-4e2c-4578-9db0-ce699a69e019)
+
+Deliverable 2.  Successfully ping google.com and provide a screenshot similar to the one below.
+![Screenshot 2025-01-15 111020](https://github.com/user-attachments/assets/c3d5cc4d-5f72-47c9-b138-9198d9eeb1f7)
+
+Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com
+![Screenshot 2025-01-15 113905](https://github.com/user-attachments/assets/7fe92539-2d21-4082-929a-72a9d7a8fab8)
+
+Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.
+![Screenshot 2025-01-15 114257](https://github.com/user-attachments/assets/e3caa883-8a71-4259-bc95-dcb0de280f9f)
+
 
