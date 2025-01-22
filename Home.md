@@ -1,1 +1,2 @@
-Welcome to the SEC-250-Tech-Journal wiki!
+Welcome to the SEC-350-Tech-Journal wiki!  
+hello there
