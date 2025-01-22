@@ -14,6 +14,17 @@ Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 
 Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.
 ![Screenshot 2025-01-15 114257](https://github.com/user-attachments/assets/e3caa883-8a71-4259-bc95-dcb0de280f9f)
 
+Deliverable 5:  Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
+![Screenshot 2025-01-22 094726](https://github.com/user-attachments/assets/154b52f4-5dc3-4bf5-868f-c9e9505bd01d)
+
+Deliverable 6:  Submit a screenshot showing rw01 successfully browsing the test page on your httpd server.
+![Screenshot 2025-01-22 103048](https://github.com/user-attachments/assets/597fbe68-7336-425b-b8c0-18ded04c6d03)
+
+Deliverable 7:  Take a screenshot that shows the test message arriving in log01’s /var/log/messages file from web01.  It should look like the last line:
+![Screenshot 2025-01-22 112431](https://github.com/user-attachments/assets/e8288654-4bdb-41c4-8ab2-2360b4bf7e0b)
+
+Deliverable 8:  Provide a screenshot that shows this layered ssh session.  It should look similar to this:
+![Screenshot 2025-01-22 112644](https://github.com/user-attachments/assets/34da975c-ecf7-41e4-8c4b-c73854f45b49)
 
 Setting up rw01 
 - Network Adapter 1 SEC-350-02-WAN 
