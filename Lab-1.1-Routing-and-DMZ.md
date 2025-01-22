@@ -27,9 +27,9 @@ Deliverable 8:  Provide a screenshot that shows this layered ssh session.  It sh
 ![Screenshot 2025-01-22 112644](https://github.com/user-attachments/assets/34da975c-ecf7-41e4-8c4b-c73854f45b49)
 
 Setting up rw01.
-Network Adapter 1 SEC-350-02-WAN.
-change password: passwd.
-new password DubbBack2!.
+- Network Adapter 1 SEC-350-02-WAN.
+- change password: passwd.
+- new password DubbBack2!.
 
 add user -
 - sudo adduser colin
