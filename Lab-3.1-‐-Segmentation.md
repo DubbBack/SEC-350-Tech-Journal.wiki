@@ -75,3 +75,42 @@ Default gateway: 172.16.200.2
 Preferred DNS: 172.16.200.2  
 
 Restart the computer to save the changes
+
+RIP on FW1 and FW-MGMT:  
+On fw01-colin do this -  
+- configure
+- set protocols rip interface eth2
+- set protocols rip network 172.16.50.0/29
+- commit
+- save
+
+On fw-mgmt do this - 
+- configure
+- set protocols rip interface eth0
+- set protocols rip network 172.16.200.0/28
+- commit
+- save
+
+Configure server wazuh:  
+do this - 
+- sudo nano /etc/netplan/00-installer-config.yaml
+![image](https://github.com/user-attachments/assets/0af83433-df09-43b7-a6d8-2fe9ad03e676)
+- sudo hostnamectl set-hostname wazuh-colin
+- ping -c 1 google.com
+- curl HTTP:/172.16.50.3 | head -n 10
+
+Remove all syslog settings on web01 and fw01:  
+On web01 do this:
+- sudo rm /etc/rsyslog.d/sec350.conf
+- sudo systemctl restart rsyslog
+
+On fw01 do this:  
+- configure
+- delete system syslog host 172.16.50.5
+- commit
+- save  
+Next do this on fw01:  
+- exit (so you are no longer in configure mode)
+- show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
+
