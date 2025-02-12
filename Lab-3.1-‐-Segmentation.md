@@ -1,3 +1,10 @@
+Firewall Configurations:  
+fw01-colin:
+![image](https://github.com/user-attachments/assets/bc29a057-3f6a-4837-b4f9-92162e78ebd8)
+
+fw-mgmt: 
+![image](https://github.com/user-attachments/assets/a8391913-de3c-4efa-bb24-05592f40d7c2)
+
 Setting up wks01-colin:  
 Network Adapter : LAN  
 Change Hostname:  
