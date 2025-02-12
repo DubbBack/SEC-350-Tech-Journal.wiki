@@ -1,4 +1,5 @@
 Setting up wks01-colin:  
+Network Adapter : LAN  
 Change Hostname:  
 Left-click This PC and select properties  
 Click Change settings and rename to wks01-colin
@@ -26,3 +27,51 @@ To add a new rule do
 - commit
 - save
 
+Setting up fw-mgmt:  
+Network Adapter 1: LAN  
+Network Adapter 2: MGMT  
+
+Set Hostname:  
+- configure
+- set system host-name fw-mgmt
+- commit
+- save
+
+Set Interfaces:  
+- configure
+- set interfaces ethernet eth0 description LAN
+- set interfaces ethernet eth0 address 172.16.150.3/24
+- set interfaces ethernet eth1 description MGMT
+- set interfaces ethernet eth1 address 172.16.200.2/28
+- commit
+- save
+
+Setup and enable DNS forwarding:  
+- configure
+- delete interfaces ethernet eth0 address dhcp
+- delete interfaces ethernet eth1 address dhcp
+- set protocols static route 0.0.0.0/0 next-hop 172.16.150.2
+- set system name-server 172.16.150.2
+- set service dns forwarding listen-address 172.16.200.2
+- set service dns forwarding allow-from 172.16.200.0/28
+- commit
+- save
+
+Configure mgmt02:  
+Network Adapter : MGMT  
+Change Hostname:  
+Left-click This PC and select properties  
+Click Change settings and rename to mgmt02-colin
+
+Create a new User:   
+Open Computer Management  
+Then create a new user and add them to the Administrators group
+
+Set IP:  
+Open Network and Internet settings and select Change adaptor options  
+IP address: 172.16.200.11  
+Subnet mask: 255.255.255.240  
+Default gateway: 172.16.200.2  
+Preferred DNS: 172.16.200.2  
+
+Restart the computer to save the changes
