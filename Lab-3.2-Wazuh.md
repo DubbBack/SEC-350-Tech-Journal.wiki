@@ -1,6 +1,7 @@
 Installing Wazuh on your server:  
 On the wazuh/jump client enter the following command to install the wazuh server -  
 - curl -sO https://packages.wazuh.com/4.3/wazuh-install.sh && sudo bash ./wazuh-install.sh -a -i   
+
 When it finishes installing make sure to copy and save the username and password it gives you at the completion of the command.  
 
 Setting up wazuh agent on web01:  
