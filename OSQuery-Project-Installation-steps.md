@@ -34,10 +34,10 @@ open the ossec.conf file with sudo (if not already root) nano /var/ossec/etc/oss
 Add the following inside the <osquery> block:  
 You may only need to change and add some of the lines  
 <"osquery">  
-  "<enabled>yes</enabled>"  
-  "<bin_path>/usr/bin/osqueryd</bin_path>"  
-  "<log_path>/var/log/osquery/osqueryd.results.log</log_path>"  
-  "<config_path>/etc/osquery/osquery.conf</config_path>"  
-"</osquery>"   
+  <"enabled">yes<"/enabled">  
+  <bin_path>/usr/bin/osqueryd</bin_path>  
+  <log_path>/var/log/osquery/osqueryd.results.log</log_path>  
+  <config_path>/etc/osquery/osquery.conf</config_path>  
+<"/osquery">   
 Then restart Wuzuh Manager with sudo systemctl restart wazuh-manager  
 
