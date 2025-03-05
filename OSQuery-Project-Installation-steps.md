@@ -36,3 +36,21 @@ You may only need to change and add some of the lines
 ![image](https://github.com/user-attachments/assets/da7b1717-f676-434b-af9c-33a599649d12)   
 Then restart Wuzuh Manager with sudo systemctl restart wazuh-manager  
 
+Step 2:  
+On web01 modify the OSQuery configuration file (you may need to create this)  
+sudo nano /etc/osquery/osquery.conf
+create the file so it looks like this
+{  
+  "options": {  
+    "host_identifier": "hostname",  
+    "logger_plugin": "filesystem",  
+    "logger_path": "/var/log/osquery",  
+    "schedule_splay_percent": 10  
+  },  
+  "schedule": {  
+    "system_info": {  
+      "query": "SELECT * FROM system_info;",  
+      "interval": 3600  
+    }  
+  }  
+}  
