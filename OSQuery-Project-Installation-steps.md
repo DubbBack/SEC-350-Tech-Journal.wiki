@@ -33,7 +33,7 @@ On jump/Wazuh client Enable the osquery module in Wazuh -
 open the ossec.conf file with sudo (if not already root) nano /var/ossec/etc/ossec.conf   
 Add the following inside the <osquery> block:  
 You may only need to change and add some of the lines  
-"<osquery>"  
+<"osquery">  
   "<enabled>yes</enabled>"  
   "<bin_path>/usr/bin/osqueryd</bin_path>"  
   "<log_path>/var/log/osquery/osqueryd.results.log</log_path>"  
