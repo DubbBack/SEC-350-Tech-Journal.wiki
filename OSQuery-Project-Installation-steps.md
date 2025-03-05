@@ -33,7 +33,7 @@ On jump/Wazuh client Enable the osquery module in Wazuh -
 open the ossec.conf file with sudo (if not already root) nano /var/ossec/etc/ossec.conf   
 Add the following inside the <osquery> block:  
 You may only need to change and add some of the lines  
-![image](https://github.com/user-attachments/assets/da7b1717-f676-434b-af9c-33a599649d12)   
+![image](https://github.com/user-attachments/assets/b3fd3217-466a-4722-92b0-47004470e15b)  
 Then restart Wuzuh Manager with sudo systemctl restart wazuh-manager  
 
 Step 2:  
