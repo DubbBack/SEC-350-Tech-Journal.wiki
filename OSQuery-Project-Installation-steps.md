@@ -52,3 +52,5 @@ sudo nano /var/ossec/etc/ossec.conf
 At the bottom of the file add:  
 ![image](https://github.com/user-attachments/assets/1c1d36ea-409c-4f64-bf00-46cedd253e28)  
 sudo systemctl restart wazuh-agent
+
+
