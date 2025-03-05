@@ -40,17 +40,15 @@ Step 2:
 On web01 modify the OSQuery configuration file (you may need to create this)  
 sudo nano /etc/osquery/osquery.conf
 create the file so it looks like this
-{  
-  "options": {  
-    "host_identifier": "hostname",  
-    "logger_plugin": "filesystem",  
-    "logger_path": "/var/log/osquery",  
-    "schedule_splay_percent": 10  
-  },  
-  "schedule": {  
-    "system_info": {  
-      "query": "SELECT * FROM system_info;",  
-      "interval": 3600  
-    }  
-  }  
-}  
+![image](https://github.com/user-attachments/assets/5a33ec7f-2389-400c-8af0-ff3e9cbce78e)  
+Then create the flags file  
+sudo nano /etc/osquery/osquery.flags  
+![image](https://github.com/user-attachments/assets/2f4ddcec-7b02-415b-af08-9cd707be3370)  
+Restart osqueryd: sudo systemctl restart osqueryd
+
+Step 3:  
+Configure Wazuh Agent on web01 -  
+sudo nano /var/ossec/etc/ossec.conf  
+At the bottom of the file add:  
+![image](https://github.com/user-attachments/assets/1c1d36ea-409c-4f64-bf00-46cedd253e28)  
+sudo systemctl restart wazuh-agent
