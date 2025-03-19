@@ -7,6 +7,7 @@ Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no 
 ![image](https://github.com/user-attachments/assets/ea4e3b23-7c00-4366-9f1f-10321a852a10)
 
 Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address. 
+![image](https://github.com/user-attachments/assets/96d6301b-b5e6-4184-a114-895c263950ad)
 
 Deliverable 3.  Configure jump to have the following characteristics
 Network: DMZ Network
