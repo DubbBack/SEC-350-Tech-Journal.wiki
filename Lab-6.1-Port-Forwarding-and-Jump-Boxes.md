@@ -13,6 +13,8 @@ set nat destination rule 10 translation port '80'
 
 set firewall name LAN-to-DMZ rule 11 source address '0.0.0.0/0'
 
+Configure jump on the DMZ:  
+
 Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.  
 ![image](https://github.com/user-attachments/assets/ea4e3b23-7c00-4366-9f1f-10321a852a10)
 
