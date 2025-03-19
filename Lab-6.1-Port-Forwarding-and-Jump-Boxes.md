@@ -3,6 +3,15 @@ Display ip routes: ip route
 Remove static route: sudo ip route del <network> via <gateway>  
 Another way is by editing the netplan configuration which the file is located in /etc/netplan/  
 
+Creating nat destination rule 10:  
+set nat destination rule 10 description 'HTTP->WEB01'  
+set nat destination rule 10 destination port '80'  
+set nat destination rule 10 inbound-interface eth0  
+set nat destination rule 10 protocol tcp   
+set nat destination rule 10 translation address 172.16.50.3  
+set nat destination rule 10 translation port '80'  
+
+
 Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.  
 ![image](https://github.com/user-attachments/assets/ea4e3b23-7c00-4366-9f1f-10321a852a10)
 
