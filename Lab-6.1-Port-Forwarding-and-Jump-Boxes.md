@@ -3,10 +3,10 @@ Display ip routes: ip route
 Remove static route: sudo ip route del <network> via <gateway>  
 Another way is by editing the netplan configuration which the file is located in /etc/netplan/  
 
-Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.
+Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.  
 ![image](https://github.com/user-attachments/assets/ea4e3b23-7c00-4366-9f1f-10321a852a10)
 
-Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address. 
+Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address.  
 ![image](https://github.com/user-attachments/assets/96d6301b-b5e6-4184-a114-895c263950ad)
 
 Deliverable 3.  Configure jump to have the following characteristics
