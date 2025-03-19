@@ -1,0 +1,29 @@
+Removing static route from rw01:  
+Display ip routes: ip route  
+Remove static route: sudo ip route del <network> via <gateway>  
+Another way is by editing the netplan configuration which the file is located in /etc/netplan/  
+
+Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.
+![image](https://github.com/user-attachments/assets/ea4e3b23-7c00-4366-9f1f-10321a852a10)
+
+Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address. 
+
+Deliverable 3.  Configure jump to have the following characteristics
+Network: DMZ Network
+IP Address: 172.16.50.4/29
+hostname: jump-yourname
+secure champuser by changing the default password
+Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, web01
+
+Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address.
+
+Deliverable 5.  Figure out how to install the wazuh agent on jump.  Note, you can pull the deb package down to mgmt01, scp it to jump and then execute the installation command against the agent installation package.  In this way, you don't have to open up the DMZ-to-WAN firewall.  Provide a screenshot showing the successful registration of your jump server's agent.
+
+Deliverable 6.  Tech Journal that covers:
+Netplan configuration, ideally this is a link to your SYS265 tech journal article.
+Port Forwarding and firewall adjustments for vyos
+Creation of a passwordless user on jump
+Key based ssh to the jump box
+Agent installation on jump
+
+Deliverable 7.  Reflection.  What gave you issues in the lab and how did you overcome them?  Note, this reflection can be either placed in your journal or can be submitted as part of the lab submission.
