@@ -14,7 +14,9 @@ Network: DMZ Network
 IP Address: 172.16.50.4/29
 hostname: jump-yourname
 secure champuser by changing the default password
-Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, web01
+Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, web01  
+![image](https://github.com/user-attachments/assets/e0fa2779-fef8-4da6-b41d-29f7fd458e9c)
+
 
 Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address.
 
