@@ -19,3 +19,9 @@ git add .
 git commit -m "description"  
 git push  
 If all of this works your GitHub should now be connected.  
+
+Deliverable 1.  Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
+
+Deliverable 2.  Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
+
+Deliverable 3.  Practice this on either mgmt02 or wks01.  Figure out how to create a keypair using either powershell or PuTTY, transfer the public portion to one of your linux systems and demonstrate a passwordless login from windows to a linux system.
