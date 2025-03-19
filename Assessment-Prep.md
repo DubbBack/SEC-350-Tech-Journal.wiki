@@ -21,6 +21,7 @@ git push
 If all of this works your GitHub should now be connected.  
 
 Deliverable 1.  Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
+![image](https://github.com/user-attachments/assets/a8102550-9744-4e8c-8b13-fa5a204a62ef)
 
 Deliverable 2.  Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
 
