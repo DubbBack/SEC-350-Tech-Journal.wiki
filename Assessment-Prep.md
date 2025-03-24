@@ -17,7 +17,7 @@ set system name-server 10.0.17.2
 
 Connecting rw01 to Github:  
 enter the following commands -   
-install git from https://git-scm.com/download/win
+install git from https://git-scm.com
 ssh-keygen -t ed25519 -C "colin.woodrow@mymail.champlain.edu"  
 eval "$(ssh-agent -s)"  
 ssh-add /root/.ssh/id_ed25519  
