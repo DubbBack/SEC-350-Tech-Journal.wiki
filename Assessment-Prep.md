@@ -1,3 +1,20 @@
+Setting up traveler so we can use it to configure the firewall:  
+Open network connections and set the static IP  
+IP: 10.0.17.46/24  
+DNS and gateway: 10.0.17.2  
+
+Initial set up of egde02(vyos):  
+set hostname: set system host-name edge02-colin  
+Set Interfaces:    
+set interfaces ethernet eth0 description SEC350-WAN  
+set interfaces ethernet eth1 description COLIN-LAN  
+set interfaces ethernet eth2 description COLIN-LAN  
+set interfaces ethernet eth0 address 10.0.17.146/24  
+set interfaces ethernet eth1 address 172.16.50.2/29  
+set interfaces ethernet eth2 address 172.16.150.2/24  
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2  
+set system name-server 10.0.17.2  
+
 Connecting rw01 to Github:  
 enter the following commands -   
 sudo su  
