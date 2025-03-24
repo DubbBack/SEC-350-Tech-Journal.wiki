@@ -17,7 +17,7 @@ set system name-server 10.0.17.2
 
 Connecting rw01 to Github:  
 enter the following commands -   
-install git from https://git-scm.com
+install git from https://git-scm.com  
 ssh-keygen -t ed25519 -C "colin.woodrow@mymail.champlain.edu"  
 eval "$(ssh-agent -s)"  
 ssh-add /root/.ssh/id_ed25519  
@@ -35,7 +35,9 @@ git config --global user.name "DubbBack"
 git add .  
 git commit -m "description"  
 git push  
-scp -r "C:\Users\champuser\SEC-350-Tech-Journal" vyos@10.0.17.146:/home/vyos/  
+scp -r "C:\Users\champuser\SEC-350-Tech-Journal" vyos@10.0.17.146:/home/vyos/ 
+sudo chmod -R 777 /home/vyos/SEC-350-Tech-Journal/config-commands.sh 
+sudo chmod -R 777 /home/vyos/SEC-350-Tech-Journal/config-backup.conf
 If all of this works your GitHub should now be connected.  
 
 Deliverable 1.  Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
