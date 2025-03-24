@@ -35,6 +35,7 @@ git config --global user.name "DubbBack"
 git add .  
 git commit -m "description"  
 git push  
+scp -r "C:\Users\champuser\SEC-350-Tech-Journal" vyos@10.0.17.146:/home/vyos/  
 If all of this works your GitHub should now be connected.  
 
 Deliverable 1.  Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
