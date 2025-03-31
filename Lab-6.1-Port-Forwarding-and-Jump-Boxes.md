@@ -30,7 +30,7 @@ Provide a screenshot similar to the one below that shows the IP address, and a c
 ![image](https://github.com/user-attachments/assets/e0fa2779-fef8-4da6-b41d-29f7fd458e9c)
 
 
-Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address.
+Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address.  
 ![image](https://github.com/user-attachments/assets/422071ef-51ce-49c5-bae4-a74c9b151634)
 
 Deliverable 5.  Figure out how to install the wazuh agent on jump.  Note, you can pull the deb package down to mgmt01, scp it to jump and then execute the installation command against the agent installation package.  In this way, you don't have to open up the DMZ-to-WAN firewall.  Provide a screenshot showing the successful registration of your jump server's agent.
