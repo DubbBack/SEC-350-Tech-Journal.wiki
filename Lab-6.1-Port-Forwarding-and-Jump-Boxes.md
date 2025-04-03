@@ -36,6 +36,8 @@ sudo chmod 600 /home/passwordlessuser/.ssh/authorized_keys
 ssh passwordlessuser@172.16.50.4  
 if everything was done right you should be able to ssh into jump as passwordlessuser without entering a password
 
+Agent installation on jump:
+
 Configure jump on the DMZ:  
 
 Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.  
