@@ -5,6 +5,7 @@ Display ip routes: ip route
 Remove static route: sudo ip route del <network> via <gateway>  
 Another way is by editing the netplan configuration which the file is located in /etc/netplan/  
 
+Port Forwarding and firewall adjustments for vyos:  
 Creating nat destination rule 10:  
 set nat destination rule 10 description 'HTTP->WEB01'  
 set nat destination rule 10 destination port '80'  
@@ -13,7 +14,15 @@ set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 172.16.50.3  
 set nat destination rule 10 translation port '80'  
 
+set firewall name WAN-to-DMZ rule 20 action 'accept'
+set firewall name WAN-to-DMZ rule 20 description 'SSH to jump'
+set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
+set firewall name WAN-to-DMZ rule 20 destination port '22'
+set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+
 set firewall name LAN-to-DMZ rule 11 source address '0.0.0.0/0'
+
+Creation of passwordless user on jump:  
 
 Configure jump on the DMZ:  
 
