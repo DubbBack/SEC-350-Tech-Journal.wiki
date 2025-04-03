@@ -20,9 +20,20 @@ set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
 set firewall name WAN-to-DMZ rule 20 destination port '22'  
 set firewall name WAN-to-DMZ rule 20 protocol 'tcp'  
 
-set firewall name LAN-to-DMZ rule 11 source address '0.0.0.0/0'
+Creation of a passwordless user on jump:
+sudo adduser passwordlessuser 
 
-Creation of passwordless user on jump:  
+Key based ssh to jump:   
+ssh-keygen  
+cat ~/.ssh/id_rsa.pub #copy the key   
+ssh colin@172.16.50.4  
+sudo mkdir -p /home/passwordlessuser/.ssh  
+echo "your-public-key" | sudo tee -a /home/passwordlessuser/.ssh/authorized_keys #paste public key in "your-public-key"  
+sudo chown -R passwordlessuser:passwordlessuser /home/passwordlessuser/.ssh  
+sudo chmod 700 /home/passwordlessuser/.ssh  
+sudo chmod 600 /home/passwordlessuser/.ssh/authorized_keys  
+ssh passwordlessuser@172.16.50.4  
+if everything was done right you should be able to ssh into jump as passwordlessuser without entering a password
 
 Configure jump on the DMZ:  
 
