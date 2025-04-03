@@ -14,11 +14,11 @@ set nat destination rule 10 protocol tcp
 set nat destination rule 10 translation address 172.16.50.3  
 set nat destination rule 10 translation port '80'  
 
-set firewall name WAN-to-DMZ rule 20 action 'accept'
-set firewall name WAN-to-DMZ rule 20 description 'SSH to jump'
-set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
-set firewall name WAN-to-DMZ rule 20 destination port '22'
-set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+set firewall name WAN-to-DMZ rule 20 action 'accept'  
+set firewall name WAN-to-DMZ rule 20 description 'SSH to jump'  
+set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'  
+set firewall name WAN-to-DMZ rule 20 destination port '22'  
+set firewall name WAN-to-DMZ rule 20 protocol 'tcp'  
 
 set firewall name LAN-to-DMZ rule 11 source address '0.0.0.0/0'
 
