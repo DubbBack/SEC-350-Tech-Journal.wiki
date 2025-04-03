@@ -28,7 +28,8 @@ ssh-keygen
 cat ~/.ssh/id_rsa.pub #copy the key   
 ssh colin@172.16.50.4  
 sudo mkdir -p /home/passwordlessuser/.ssh  
-echo "your-public-key" | sudo tee -a /home/passwordlessuser/.ssh/authorized_keys #paste public key in "your-public-key"  
+echo "your-public-key" | sudo tee -a /home/passwordlessuser/.ssh/authorized_keys  
+#paste public key in "your-public-key"  
 sudo chown -R passwordlessuser:passwordlessuser /home/passwordlessuser/.ssh  
 sudo chmod 700 /home/passwordlessuser/.ssh  
 sudo chmod 600 /home/passwordlessuser/.ssh/authorized_keys  
