@@ -1,17 +1,5 @@
 Netplan configuration for jump:  
-network:  
-  version: 2  
-  ethernets:  
-    ens160:  
-      addresses:  
-        - 172.16.50.4/29  
-      routes:  
-        - to: default  
-          via: 172.16.50.2  
-      nameservers:  
-        addresses:  
-          - 172.16.50.2  
-
+![image](https://github.com/user-attachments/assets/2cf3d6dc-a293-421b-bf90-10ce793d43b8)  
 Removing static route from rw01:  
 Display ip routes: ip route  
 Remove static route: sudo ip route del <network> via <gateway>  
