@@ -59,6 +59,7 @@ Deliverable 4.  Provide a screenshot similar to the one above that shows a passw
 ![image](https://github.com/user-attachments/assets/422071ef-51ce-49c5-bae4-a74c9b151634)
 
 Deliverable 5.  Figure out how to install the wazuh agent on jump.  Note, you can pull the deb package down to mgmt01, scp it to jump and then execute the installation command against the agent installation package.  In this way, you don't have to open up the DMZ-to-WAN firewall.  Provide a screenshot showing the successful registration of your jump server's agent.
+![image](https://github.com/user-attachments/assets/5135a259-34ba-4bfb-b3d1-7a17baa15f05)
 
 Deliverable 6.  Tech Journal that covers:
 Netplan configuration, ideally this is a link to your SYS265 tech journal article.
