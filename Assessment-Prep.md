@@ -44,5 +44,8 @@ Deliverable 1.  Backup your current fw01 configuration github, provide a screens
 ![image](https://github.com/user-attachments/assets/a8102550-9744-4e8c-8b13-fa5a204a62ef)
 
 Deliverable 2.  Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
+![image](https://github.com/user-attachments/assets/3f3bb0f6-a280-4fd2-9e07-6df481b98cc3)
 
 Deliverable 3.  Practice this on either mgmt02 or wks01.  Figure out how to create a keypair using either powershell or PuTTY, transfer the public portion to one of your linux systems and demonstrate a passwordless login from windows to a linux system.
+![image](https://github.com/user-attachments/assets/eb52a71a-0f25-49be-aeb0-0545558bae46)
+
