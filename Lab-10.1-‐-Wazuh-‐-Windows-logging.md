@@ -25,3 +25,9 @@ On wks01 right click on my PC (can be found in file explore) >> Properties >> Re
 There you can add wks01 to your domain  
 ![image](https://github.com/user-attachments/assets/06c3def0-6c3a-4b9f-84e2-1da9dc59cffd)
 
+Creating Agents on MGMT02 and wks01:  
+![image](https://github.com/user-attachments/assets/979a6c7d-8bbf-425e-8619-05eb433d42da)
+
+
+
+
