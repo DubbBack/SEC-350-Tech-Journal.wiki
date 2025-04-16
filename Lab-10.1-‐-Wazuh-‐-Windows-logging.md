@@ -1,7 +1,27 @@
+Power off nginx and traveler, jump too unless your wazuh server is there.  
+
 Installing Active Directory Domain Services on mgmt02 -  
 On mgmt02 open server manager and add the role "Active Directory Domain Services" (features you will leave with default options)  
 Once that completes, you will have to upgrade mgmt02 to the domain server.  
 Select Add a new forest  
 Keep the rest of the options as the defaults  
 
+Creating and configuring DNS forward and reverse lookups:  
+Create the reverse lookup zones for 172.16.50,.150 and .200  
+All will be primary zones!  
+Forward lookups -  
+create all the A records for the ips you want to connect to make sure to select "create associated pointer(ptr) record" 
+
+Opening needed ports for a domain join -  
+On mgmt02 create inbound and outbound firewall rules  
+Create a rule called Domain Join Allow for TCP and one for UDP   
+Rule type = port  
+Ports = TCP: 3268, 3269, 139, 464, 445, 335, 53, 1025-5000, 49152-65535 UDP: 88, 138, 389, 464, 445, 335, 53, 1025-5000, 49152-65535  
+Action = Allow the connection  
+Finish adding the rule  
+
 Adding wks01 to the domain -  
+On wks01 right click on my PC (can be found in file explore) >> Properties >> Rename this PC >> Change..  
+There you can add wks01 to your domain  
+![image](https://github.com/user-attachments/assets/06c3def0-6c3a-4b9f-84e2-1da9dc59cffd)
+
