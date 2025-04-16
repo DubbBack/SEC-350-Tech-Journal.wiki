@@ -29,8 +29,10 @@ Creating Agents on MGMT02 and wks01:
 ![image](https://github.com/user-attachments/assets/979a6c7d-8bbf-425e-8619-05eb433d42da)
 
 Deliverable 3.  Login to yourname@yourdomain on wks1.  This should be a valid connection.  You should be able find the workstation login event within the events for the wks1 agent.
+![image](https://github.com/user-attachments/assets/fe07592b-b96e-4c12-83f6-f9c619fe888c)
 
 Deliverable 4.  Login to eviluser@yourdomain on wks1.  This should fail.  Find the event where data.win.eventdata.targetUserName=eviluser
+![image](https://github.com/user-attachments/assets/b64a9f78-7c1d-42c7-b7bb-c5387100422e)
 
 Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain administrator credentials.  Find the event that shows that connection.
 
