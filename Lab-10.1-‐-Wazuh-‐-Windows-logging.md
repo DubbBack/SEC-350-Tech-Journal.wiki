@@ -28,6 +28,15 @@ There you can add wks01 to your domain
 Creating Agents on MGMT02 and wks01:  
 ![image](https://github.com/user-attachments/assets/979a6c7d-8bbf-425e-8619-05eb433d42da)
 
+Deliverable 3.  Login to yourname@yourdomain on wks1.  This should be a valid connection.  You should be able find the workstation login event within the events for the wks1 agent.
+
+Deliverable 4.  Login to eviluser@yourdomain on wks1.  This should fail.  Find the event where data.win.eventdata.targetUserName=eviluser
+
+Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain administrator credentials.  Find the event that shows that connection.
+
+
+Deliverable 6.  Do RDP test again but use incorrect credentials.  Make sure to show that this was a remote login attempt to include the source address or hostname
+
 
 
 
