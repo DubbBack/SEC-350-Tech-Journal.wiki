@@ -26,7 +26,7 @@ There you can add wks01 to your domain
 ![image](https://github.com/user-attachments/assets/06c3def0-6c3a-4b9f-84e2-1da9dc59cffd)
 
 Creating Agents on MGMT02 and wks01:  
-For mgmt02 the easiest way is to just download chrome from internet explorer and then create the new agent from there to avoid copying issues and typing a long command. 
+For mgmt02 the easiest way is to just download chrome from internet explorer and then create the new agent from there to avoid copying issues and typing a long command.  
 ![image](https://github.com/user-attachments/assets/979a6c7d-8bbf-425e-8619-05eb433d42da)
 
 Deliverable 3.  Login to yourname@yourdomain on wks1.  This should be a valid connection.  You should be able find the workstation login event within the events for the wks1 agent.
