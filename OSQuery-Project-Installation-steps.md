@@ -16,6 +16,7 @@ Osquery should be installed meaning you can use the following commands -
 - osqueryctl
 - osqueryd
 - osqueryi  
+
 Starting, Stopping and Restarting osqueryd -  
 - osqueryctl start osqueryd
 - osqueryctl stop osqueryd
